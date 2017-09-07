@@ -50,4 +50,6 @@ or:
 ```
 return self.getTokenPromise ().then(() => {
 ```
-Both `getTokenCallback` and `getTokenPromise` check to see if there is a params.token on the magento object.  If there is, it simply returns or resolves the promise.  If not, it will request the token from Magento and save it.  
+Both `getTokenCallback` and `getTokenPromise` check to see if there is a params.token on the magento object.  If there is, it simply returns or resolves the promise.  If not, it will request the token from Magento and save it.
+
+So, all requests have the overhead of checking to see if there is a token on the object.
