@@ -5,7 +5,7 @@ curl -X POST "base_magento_url/index.php/rest/V1/integration/admin/token"\
  -H "Content-Type:application/json"\
  -d '{"username": "admin_username", "password": "admin_password"}'
 ```
-The access token is an alphanumeric string.  Here is an example: 0qnh0gvypwximf6alrrw516uho2vop7g.  You can use the token, `token`, that you get in a curl command like this:
+The access token is an alphanumeric string.  Here is an example: `0qnh0gvypwximf6alrrw516uho2vop7g`.  You can use the `token` in a curl command like this (replace `token` with your token):
 ```
 curl -X "GET" "base_magento_url/rest/V1/customers/search?searchCriteria=''"\
  -H "Authorization: Bearer token"
